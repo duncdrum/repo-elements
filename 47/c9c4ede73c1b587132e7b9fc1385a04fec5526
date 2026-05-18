@@ -1,0 +1,103 @@
+.gitignore
+  s_8b02c97966fa58::t_84639510c9ff6b 1-3,7-9
+  h_ff0005bef58c9d 4-6
+  s_8b02c97966fa58::t_d4b71e83832528 10
+src/repo-changelog.js
+  s_8b02c97966fa58::t_6ab031b21f2a38 2-4,7-9
+README.md
+  s_8b02c97966fa58::t_5f9d3f15b25a31 1,3,5,7-14,16-41
+src/repo-url.js
+  s_8b02c97966fa58::t_8104b570fa85d6 2-4,9
+src/repo-description.js
+  s_8b02c97966fa58::t_247e9cbe3bc73c 2-4,7-9
+src/repo-license.js
+  s_8b02c97966fa58::t_bc8c74d5f724be 2-4,7-9
+src/repo-app.js
+  s_8b02c97966fa58::t_deb1d76d871abe 2-16,18-50,55-57,59-67,69,71-74,76-82,85-87,89-101,104-106
+  s_8b02c97966fa58::t_41a353a9e92a46 75,83,88,102
+.github/workflows/ci.yml
+  s_8b02c97966fa58::t_3eb5ce9f0f0c33 1-61
+src/repo-authors.js
+  s_8b02c97966fa58::t_838d29168284e4 3-6,8-15,17-25
+src/repo-other.js
+  s_8b02c97966fa58::t_a94a9cbbf0e9f6 3-4,6-7,9-11
+test/cypress/support/e2e.js
+  s_8b02c97966fa58::t_0c60b483eb94d5 1
+src/repo-change.js
+  s_8b02c97966fa58::t_8bd80066da7613 3-11,13-14,16-18
+cypress.config.js
+  s_8b02c97966fa58::t_3150e69dded27b 4-5,7-11,16,18,21-50
+src/repo-requires.js
+  s_8b02c97966fa58::t_74208db8d0df07 3-6,8-15,17-26
+src/repo-abbrev.js
+  s_8b02c97966fa58::t_ca5294c15147a4 2-4,7-9
+src/repo-icon.js
+  s_8b02c97966fa58::t_a96afa0626fa42 2-5,7-20,22-24
+vite.config.js
+  s_8b02c97966fa58::t_279d77c841bc15 2,4-17
+src/repo-type.js
+  s_8b02c97966fa58::t_73d032780945a6 2-17,19-21
+src/repo-author.js
+  s_8b02c97966fa58::t_57b02e28c503c9 3-11,13-14,16-18
+.releaserc.json
+  s_8b02c97966fa58::t_7f0000d64b469d 1-33
+tools/lit-migration-template/README.md
+  s_8b02c97966fa58::t_442bd02428a190 1-11
+demo/index.html
+  s_8b02c97966fa58::t_12a541ee11a1b9 1-31
+src/repo-available.js
+  s_8b02c97966fa58::t_23777e104d484a 3-27,29-38
+test/cypress/component/01-smoke.cy.js
+  s_8b02c97966fa58::t_71d96cfff70ea4 1-2,5
+src/repo-name.js
+  s_8b02c97966fa58::t_081b9dc867b91f 2-4,7-9
+eslint.config.js
+  s_8b02c97966fa58::t_6d445c3827c96f 4-19
+test/cypress/component/repo-name.cy.js
+  s_8b02c97966fa58::t_11982b00ee4eb0 2-4
+src/repo-version.js
+  s_8b02c97966fa58::t_b99aecbae52537 4-10,12-38,40-41,43-45,47-50,52-54,56-64,66-80,82-84
+src/repo-note.js
+  s_8b02c97966fa58::t_2c801616fe2e6b 2-4,7-9
+src/repo-installed.js
+  s_8b02c97966fa58::t_080fca167ca8dc 2-4,7-9
+src/repo-elements.js
+  s_8b02c97966fa58::t_93710696c1efbc 22
+rollup.config.mjs
+  s_8b02c97966fa58::t_6125cd027961b9 3,5-21
+package.json
+  s_8b02c97966fa58::t_942406cd3f4e70 38
+  s_8b02c97966fa58::t_75173456aa4ef6 2-9,11-15,17-19,21-37,39-48,50-65
+  s_8b02c97966fa58::t_40c33c1e5ce407 49
+src/repo-website.js
+  s_8b02c97966fa58::t_446c24e58fbd2e 2-4,7-9
+src/repo-label-row.js
+  s_8b02c97966fa58::t_aab4f114428e30 3-6,8,10-17
+test/cypress/support/component-index.html
+  s_8b02c97966fa58::t_0c6193bc0474c7 1-8,10-11
+test/cypress/component/repo-icon.cy.js
+  s_8b02c97966fa58::t_7aa9b99fc287a5 2-4
+src/repo-styles.js
+  s_8b02c97966fa58::t_4996b23805384a 2-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "47c9c4ede73c1b587132e7b9fc1385a04fec5526",
+  "prompts": {},
+  "humans": {
+    "h_ff0005bef58c9d": {
+      "author": "duncdrum <d.paterson@me.com>"
+    }
+  },
+  "sessions": {
+    "s_8b02c97966fa58": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "643cba35-b53a-4abb-bc41-fda94401461c",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
