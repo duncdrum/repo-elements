@@ -1,1 +1,10 @@
-.idea
+node_modules/
+dist/
+.idea/
+.zed/
+.vscode/
+.cursor/
+test/cypress/screenshots/
+test/cypress/videos/
+bower_components/
+*.log
